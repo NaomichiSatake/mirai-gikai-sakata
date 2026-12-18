@@ -1,0 +1,3280 @@
+[
+  {
+    "id": "2026-12",
+    "label": "令和8年 第9回12月定例議会",
+    "dates": "掲載件数 21件",
+    "note": "追加提案4件を含みます。議決結果は未確認です。",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 25,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "市道の草刈り中に飛び石で車両を傷つけた事故について、市が損害賠償額を82,500円と決めたことを報告します。",
+        "result": "報告案件",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 26,
+        "title": "専決事項の報告について(林道熊沢線2号箇所災害復旧工事請負契約の変更)",
+        "headline": "専決事項の報告（林道熊沢線2号箇所災害復旧工事請負契約の変更）",
+        "category": "報告",
+        "summary": "林道熊沢線の災害復旧工事について、工期の変更を市が専決処分したことを報告します。",
+        "result": "報告案件",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 113,
+        "title": "令和8年度酒田市一般会計補正予算(第6号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第6号）",
+        "category": "予算",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 114,
+        "title": "令和8年度酒田市介護保険特別会計補正予算(第3号)",
+        "headline": "令和8年度酒田市介護保険特別会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 115,
+        "title": "酒田市滝の里ふれあい館設置管理条例の廃止について",
+        "headline": "酒田市滝の里ふれあい館設置管理条例の廃止",
+        "category": "条例",
+        "summary": "施設が当初の目的を果たしたとして、設置管理条例を廃止する案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 116,
+        "title": "酒田市道路占用料徴収条例の一部改正について",
+        "headline": "酒田市道路占用料徴収条例の一部改正",
+        "category": "条例",
+        "summary": "道路法施行令の改正に合わせ、道路の占用料を改定する案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 117,
+        "title": "酒田市都市公園条例及び酒田市公園条例の一部改正について",
+        "headline": "酒田市都市公園条例及び酒田市公園条例の一部改正",
+        "category": "条例",
+        "summary": "公園の占用などにかかる使用料を見直す案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 118,
+        "title": "酒田市酒田駅前交流拠点施設ミライニ及び八幡分館・松山分館・ひらた図書センターの指定管理者の指定について",
+        "headline": "酒田駅前交流拠点施設ミライニ及び八幡分館・松山分館・ひらた図書センターの指定管理者の指定",
+        "category": "指定管理者",
+        "summary": "令和9年4月から5年間、シダックス大新東ヒューマンサービス株式会社東北支店を指定管理者とする案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 119,
+        "title": "十坂学区学童保育所の指定管理者の指定について",
+        "headline": "十坂学区学童保育所の指定管理者の指定",
+        "category": "指定管理者",
+        "summary": "社会福祉法人十坂協会を指定管理者とする案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 120,
+        "title": "酒田市道路線の廃止について",
+        "headline": "酒田市道路線の廃止",
+        "category": "道路",
+        "summary": "河川の災害復旧に伴い、前山橋周辺の市道を再編する案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 121,
+        "title": "酒田市道路線の認定について",
+        "headline": "酒田市道路線の認定",
+        "category": "道路",
+        "summary": "前山橋周辺の市道再編に伴い、路線を認定する案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 122,
+        "title": "請負契約の変更について(第一・第二川南アパート解体工事)",
+        "headline": "請負契約の変更（第一・第二川南アパート解体工事）",
+        "category": "契約",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 123,
+        "title": "請負契約の変更について(令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その1))",
+        "headline": "請負契約の変更（令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その1））",
+        "category": "契約",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 124,
+        "title": "請負契約の変更について(令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その8))",
+        "headline": "請負契約の変更（令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その8））",
+        "category": "契約",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 125,
+        "title": "請負契約の変更について((繰越明許費)令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その10))",
+        "headline": "請負契約の変更（（繰越明許費）令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その10））",
+        "category": "契約",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 126,
+        "title": "請負契約の変更について((繰越明許費)令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その15))",
+        "headline": "請負契約の変更（（繰越明許費）令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その15））",
+        "category": "契約",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 127,
+        "title": "酒田市副市長の選任について",
+        "headline": "酒田市副市長の選任",
+        "category": "選任",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261126gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261210gian.pdf#page=1",
+            "label": "人事案件（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 128,
+        "title": "令和8年度酒田市一般会計補正予算(第7号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第7号）",
+        "category": "予算",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261211gaiyou_tuika.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 129,
+        "title": "令和8年度酒田市定期航路事業特別会計補正予算(第4号)",
+        "headline": "令和8年度酒田市定期航路事業特別会計補正予算（第4号）",
+        "category": "予算",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261211gaiyou_tuika.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 130,
+        "title": "令和8年度酒田市国民健康保険特別会計補正予算(第3号)",
+        "headline": "令和8年度酒田市国民健康保険特別会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261211gaiyou_tuika.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 131,
+        "title": "酒田市一般職の職員の給与に関する条例及び酒田市特別職の職員の給与等に関する条例の一部改正について",
+        "headline": "酒田市一般職の職員の給与に関する条例及び酒田市特別職の職員の給与等に関する条例の一部改正",
+        "category": "条例",
+        "summary": "一般職の給料表や、期末手当・勤勉手当の支給月数などを見直す案です。",
+        "result": "議決結果未確認",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20261211gaiyou_tuika.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-09",
+    "label": "令和8年 第8回9月定例議会",
+    "dates": "掲載件数 66件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 21,
+        "title": "令和7年度酒田市一般会計継続費精算報告について",
+        "headline": "令和7年度酒田市一般会計継続費精算報告",
+        "category": "報告",
+        "summary": "",
+        "result": "9月1日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 22,
+        "title": "令和7年度酒田市財政健全化判断比率及び資金不足比率の報告について",
+        "headline": "令和7年度酒田市財政健全化判断比率及び資金不足比率の報告",
+        "category": "報告",
+        "summary": "",
+        "result": "9月1日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 23,
+        "title": "地方独立行政法人山形県・酒田市病院機構の令和7年度における業務の実績に関する評価結果について",
+        "headline": "地方独立行政法人山形県・酒田市病院機構の令和7年度における業務の実績に関する評価結果",
+        "category": "報告",
+        "summary": "",
+        "result": "9月1日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 24,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "9月1日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 1,
+        "title": "令和7年度酒田市一般会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市一般会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 2,
+        "title": "令和7年度酒田市定期航路事業特別会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市定期航路事業特別会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 3,
+        "title": "令和7年度酒田市国民健康保険特別会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市国民健康保険特別会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 4,
+        "title": "令和7年度酒田市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市後期高齢者医療事業特別会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 5,
+        "title": "令和7年度酒田市介護保険特別会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市介護保険特別会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 6,
+        "title": "令和7年度酒田市風力発電事業特別会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市風力発電事業特別会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 7,
+        "title": "令和7年度酒田市駐車場事業特別会計歳入歳出決算の認定について",
+        "headline": "令和7年度酒田市駐車場事業特別会計歳入歳出決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 8,
+        "title": "令和7年度酒田市水道事業会計決算の認定について",
+        "headline": "令和7年度酒田市水道事業会計決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "認",
+        "number": 9,
+        "title": "令和7年度酒田市下水道事業会計決算の認定について",
+        "headline": "令和7年度酒田市下水道事業会計決算の認定",
+        "category": "決算",
+        "summary": "",
+        "result": "9月11日 認定",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 65,
+        "title": "令和8年度酒田市一般会計補正予算(第4号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第4号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 66,
+        "title": "令和8年度酒田市定期航路事業特別会計補正予算(第3号)",
+        "headline": "令和8年度酒田市定期航路事業特別会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 67,
+        "title": "令和8年度酒田市国民健康保険特別会計補正予算(第2号)",
+        "headline": "令和8年度酒田市国民健康保険特別会計補正予算（第2号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 68,
+        "title": "令和8年度酒田市後期高齢者医療事業特別会計補正予算(第2号)",
+        "headline": "令和8年度酒田市後期高齢者医療事業特別会計補正予算（第2号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 69,
+        "title": "令和8年度酒田市介護保険特別会計補正予算(第2号)",
+        "headline": "令和8年度酒田市介護保険特別会計補正予算（第2号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 70,
+        "title": "令和8年度酒田市風力発電事業特別会計補正予算(第1号)",
+        "headline": "令和8年度酒田市風力発電事業特別会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 71,
+        "title": "令和8年度酒田市駐車場事業特別会計補正予算(第1号)",
+        "headline": "令和8年度酒田市駐車場事業特別会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 72,
+        "title": "酒田市立図書館設置管理条例の一部改正について",
+        "headline": "酒田市立図書館設置管理条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 73,
+        "title": "酒田市酒田駅前交流拠点施設ミライニ設置管理条例の一部改正について",
+        "headline": "酒田駅前交流拠点施設ミライニ設置管理条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 74,
+        "title": "酒田市児童発達支援センター設置管理条例の一部改正について",
+        "headline": "酒田市児童発達支援センター設置管理条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 75,
+        "title": "請負契約の締結について(酒田市立十坂小学校改修工事(建築工事))",
+        "headline": "請負契約の締結（酒田市立十坂小学校改修工事（建築工事））",
+        "category": "契約",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 76,
+        "title": "請負契約の締結について(酒田市立十坂小学校改修工事(電気設備工事))",
+        "headline": "請負契約の締結（酒田市立十坂小学校改修工事（電気設備工事））",
+        "category": "契約",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 77,
+        "title": "物品の取得について(GIGAスクール用タブレット端末)",
+        "headline": "物品の取得（GIGAスクール用タブレット端末）",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 78,
+        "title": "請負契約の変更について(公共土木施設災害復旧事業令和7年度公共災害復旧工事(第1工区))",
+        "headline": "請負契約の変更（公共土木施設災害復旧事業令和7年度公共災害復旧工事（第1工区））",
+        "category": "契約",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 79,
+        "title": "令和7年度酒田市水道事業会計未処分利益剰余金の処分について",
+        "headline": "令和7年度酒田市水道事業会計未処分利益剰余金の処分",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 80,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 81,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 82,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 83,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 84,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 85,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 86,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 87,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 88,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 89,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 90,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 91,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 92,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 93,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 94,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 95,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 96,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 97,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 98,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 99,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 100,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 101,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 102,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 103,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 104,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 105,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 106,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 107,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 108,
+        "title": "酒田市農業委員会委員の任命について",
+        "headline": "酒田市農業委員会委員の任命",
+        "category": "その他",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 109,
+        "title": "酒田市固定資産評価審査委員会委員の選任について",
+        "headline": "酒田市固定資産評価審査委員会委員の選任",
+        "category": "選任",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 110,
+        "title": "酒田市固定資産評価審査委員会委員の選任について",
+        "headline": "酒田市固定資産評価審査委員会委員の選任",
+        "category": "選任",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 111,
+        "title": "酒田市固定資産評価審査委員会委員の選任について",
+        "headline": "酒田市固定資産評価審査委員会委員の選任",
+        "category": "選任",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 112,
+        "title": "令和8年度酒田市一般会計補正予算(第5号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第5号）",
+        "category": "予算",
+        "summary": "",
+        "result": "9月16日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260914gaiyou_tuika.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "諮",
+        "number": 3,
+        "title": "人権擁護委員の候補者の推薦について",
+        "headline": "人権擁護委員の候補者の推薦",
+        "category": "諮問",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260824gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "諮",
+        "number": 4,
+        "title": "人権擁護委員の候補者の推薦について",
+        "headline": "人権擁護委員の候補者の推薦",
+        "category": "諮問",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "諮",
+        "number": 5,
+        "title": "人権擁護委員の候補者の推薦について",
+        "headline": "人権擁護委員の候補者の推薦",
+        "category": "諮問",
+        "summary": "",
+        "result": "9月11日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議会",
+        "number": 2,
+        "title": "認第1号「令和7年度酒田市一般会計歳入歳出決算の認定について」に対する附帯決議について",
+        "headline": "認第1号「令和7年度酒田市一般会計歳入歳出決算の認定について」に対する附帯決議",
+        "category": "議会提出議案",
+        "summary": "",
+        "result": "9月11日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議員派遣",
+        "number": 0,
+        "title": "議員派遣について(報告)",
+        "headline": "議員派遣（報告）",
+        "category": "議員派遣",
+        "summary": "",
+        "result": "9月16日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-09.pdf#page=4",
+            "label": "議決結果（PDF・4ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-08",
+    "label": "令和8年 第7回8月臨時議会",
+    "dates": "掲載件数 5件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 17,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "8月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-08.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260729gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 18,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "8月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-08.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260729gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 19,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "8月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-08.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260729gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 20,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "8月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-08.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260729gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 64,
+        "title": "令和8年度酒田市一般会計補正予算(第3号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "8月3日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-08.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260729gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-06",
+    "label": "令和8年 第6回6月定例議会",
+    "dates": "掲載件数 28件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 10,
+        "title": "令和7年度酒田市一般会計継続費繰越計算書の報告について",
+        "headline": "令和7年度酒田市一般会計継続費繰越計算書の報告",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 11,
+        "title": "令和7年度酒田市一般会計繰越明許費繰越計算書の報告について",
+        "headline": "令和7年度酒田市一般会計繰越明許費繰越計算書の報告",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 12,
+        "title": "令和7年度酒田市一般会計事故繰越し繰越計算書の報告について",
+        "headline": "令和7年度酒田市一般会計事故繰越し繰越計算書の報告",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 13,
+        "title": "令和7年度酒田市水道事業会計予算繰越計算書の報告について",
+        "headline": "令和7年度酒田市水道事業会計予算繰越計算書の報告",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 14,
+        "title": "令和7年度酒田市下水道事業会計予算繰越計算書の報告について",
+        "headline": "令和7年度酒田市下水道事業会計予算繰越計算書の報告",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 15,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 16,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "6月3日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 44,
+        "title": "令和8年度酒田市一般会計補正予算(第2号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第2号）",
+        "category": "予算",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 45,
+        "title": "令和8年度酒田市定期航路事業特別会計補正予算(第2号)",
+        "headline": "令和8年度酒田市定期航路事業特別会計補正予算（第2号）",
+        "category": "予算",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 46,
+        "title": "令和8年度酒田市国民健康保険特別会計補正予算(第1号)",
+        "headline": "令和8年度酒田市国民健康保険特別会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 47,
+        "title": "令和8年度酒田市後期高齢者医療事業特別会計補正予算(第1号)",
+        "headline": "令和8年度酒田市後期高齢者医療事業特別会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 48,
+        "title": "令和8年度酒田市介護保険特別会計補正予算(第1号)",
+        "headline": "令和8年度酒田市介護保険特別会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 49,
+        "title": "酒田市一般職の職員の給与に関する条例の一部改正について",
+        "headline": "酒田市一般職の職員の給与に関する条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 50,
+        "title": "酒田市基金条例の一部改正について",
+        "headline": "酒田市基金条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 51,
+        "title": "酒田市税条例の一部改正について",
+        "headline": "酒田市税条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 52,
+        "title": "酒田市都市計画税条例の一部改正について",
+        "headline": "酒田市都市計画税条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 53,
+        "title": "酒田市印鑑条例及び酒田市手数料条例の一部改正について",
+        "headline": "酒田市印鑑条例及び酒田市手数料条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 54,
+        "title": "請負契約の締結について(酒田市美術館大規模改修工事(建築工事))",
+        "headline": "請負契約の締結（酒田市美術館大規模改修工事（建築工事））",
+        "category": "契約",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 55,
+        "title": "物品の取得について(業務用パソコン等)",
+        "headline": "物品の取得（業務用パソコン等）",
+        "category": "その他",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 56,
+        "title": "請負契約の締結について(鳥海八幡中学校屋内運動場長寿命化改修工事(建築工事))",
+        "headline": "請負契約の締結（鳥海八幡中学校屋内運動場長寿命化改修工事（建築工事））",
+        "category": "契約",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 57,
+        "title": "物品の取得について(スクールバス)",
+        "headline": "物品の取得（スクールバス）",
+        "category": "その他",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 58,
+        "title": "物品の取得について(光ケ丘プールタッチプレート)",
+        "headline": "物品の取得（光ケ丘プールタッチプレート）",
+        "category": "その他",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 59,
+        "title": "物品の取得について(除雪ドーザ)",
+        "headline": "物品の取得（除雪ドーザ）",
+        "category": "その他",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 60,
+        "title": "物品の取得について(ロータリ除雪車)",
+        "headline": "物品の取得（ロータリ除雪車）",
+        "category": "その他",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 61,
+        "title": "請負契約の締結について(第一・第二川南アパート解体工事)",
+        "headline": "請負契約の締結（第一・第二川南アパート解体工事）",
+        "category": "契約",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 62,
+        "title": "請負契約の変更について(令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その1))",
+        "headline": "請負契約の変更（令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その1））",
+        "category": "契約",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=6",
+            "label": "議案概要（PDF・6ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 63,
+        "title": "請負契約の変更について(令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その8))",
+        "headline": "請負契約の変更（令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その8））",
+        "category": "契約",
+        "summary": "",
+        "result": "6月15日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260528gaiyou.pdf#page=6",
+            "label": "議案概要（PDF・6ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議員派遣",
+        "number": 0,
+        "title": "議員派遣について",
+        "headline": "議員派遣",
+        "category": "議員派遣",
+        "summary": "",
+        "result": "6月18日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-06.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-04",
+    "label": "令和8年 第5回4月臨時議会",
+    "dates": "掲載件数 10件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 3,
+        "title": "専決事項の報告について(八幡体育館改築工事(建築工事)請負契約の変更)",
+        "headline": "専決事項の報告（八幡体育館改築工事（建築工事）請負契約の変更）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 4,
+        "title": "専決事項の報告について(公共土木施設災害復旧事業令和7年度公共災害復旧工事(第1工区)請負契約の変更)",
+        "headline": "専決事項の報告（公共土木施設災害復旧事業令和7年度公共災害復旧工事（第1工区）請負契約の変更）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 5,
+        "title": "専決事項の報告について(酒田市税条例の一部改正)",
+        "headline": "専決事項の報告（酒田市税条例の一部改正）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 6,
+        "title": "専決事項の報告について(酒田市都市計画税条例の一部改正)",
+        "headline": "専決事項の報告（酒田市都市計画税条例の一部改正）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 7,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 8,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "報",
+        "number": 9,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "4月17日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 41,
+        "title": "令和8年度酒田市一般会計補正予算(第1号)",
+        "headline": "令和8年度酒田市一般会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "4月17日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 42,
+        "title": "令和8年度酒田市定期航路事業特別会計補正予算(第1号)",
+        "headline": "令和8年度酒田市定期航路事業特別会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "4月17日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 43,
+        "title": "酒田市国民健康保険税条例の一部改正について",
+        "headline": "酒田市国民健康保険税条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "4月17日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-04rinji.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260413gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-03",
+    "label": "令和8年 第4回3月定例議会",
+    "dates": "掲載件数 41件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 2,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "2月24日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 5,
+        "title": "令和7年度酒田市一般会計補正予算(第12号)",
+        "headline": "令和7年度酒田市一般会計補正予算（第12号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 6,
+        "title": "令和7年度酒田市定期航路事業特別会計補正予算(第2号)",
+        "headline": "令和7年度酒田市定期航路事業特別会計補正予算（第2号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 7,
+        "title": "令和7年度酒田市国民健康保険特別会計補正予算(第3号)",
+        "headline": "令和7年度酒田市国民健康保険特別会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 8,
+        "title": "令和7年度酒田市後期高齢者医療事業特別会計補正予算(第3号)",
+        "headline": "令和7年度酒田市後期高齢者医療事業特別会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 9,
+        "title": "令和7年度酒田市介護保険特別会計補正予算(第3号)",
+        "headline": "令和7年度酒田市介護保険特別会計補正予算（第3号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 10,
+        "title": "令和7年度酒田市水道事業会計補正予算(第1号)",
+        "headline": "令和7年度酒田市水道事業会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 11,
+        "title": "令和7年度酒田市下水道事業会計補正予算(第1号)",
+        "headline": "令和7年度酒田市下水道事業会計補正予算（第1号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 12,
+        "title": "酒田市過疎地域持続的発展計画の策定について",
+        "headline": "酒田市過疎地域持続的発展計画の策定",
+        "category": "その他",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 13,
+        "title": "辺地に係る公共的施設の総合整備計画の変更について",
+        "headline": "辺地に係る公共的施設の総合整備計画の変更",
+        "category": "その他",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 14,
+        "title": "辺地に係る公共的施設の総合整備計画の策定について",
+        "headline": "辺地に係る公共的施設の総合整備計画の策定",
+        "category": "その他",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 15,
+        "title": "請負契約の変更について(令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その1))",
+        "headline": "請負契約の変更（令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その1））",
+        "category": "契約",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 16,
+        "title": "請負契約の変更について(令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その8))",
+        "headline": "請負契約の変更（令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その8））",
+        "category": "契約",
+        "summary": "",
+        "result": "2月27日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=2",
+            "label": "議案概要（PDF・2ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 17,
+        "title": "令和8年度酒田市一般会計予算",
+        "headline": "令和8年度酒田市一般会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 18,
+        "title": "令和8年度酒田市定期航路事業特別会計予算",
+        "headline": "令和8年度酒田市定期航路事業特別会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 19,
+        "title": "令和8年度酒田市国民健康保険特別会計予算",
+        "headline": "令和8年度酒田市国民健康保険特別会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 20,
+        "title": "令和8年度酒田市後期高齢者医療事業特別会計予算",
+        "headline": "令和8年度酒田市後期高齢者医療事業特別会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 21,
+        "title": "令和8年度酒田市介護保険特別会計予算",
+        "headline": "令和8年度酒田市介護保険特別会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 22,
+        "title": "令和8年度酒田市風力発電事業特別会計予算",
+        "headline": "令和8年度酒田市風力発電事業特別会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 23,
+        "title": "令和8年度酒田市駐車場事業特別会計予算",
+        "headline": "令和8年度酒田市駐車場事業特別会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 24,
+        "title": "令和8年度酒田市下水道事業会計予算",
+        "headline": "令和8年度酒田市下水道事業会計予算",
+        "category": "予算",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 25,
+        "title": "酒田市基金条例の一部改正について",
+        "headline": "酒田市基金条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 26,
+        "title": "酒田市一般職の職員の給与に関する条例の一部改正について",
+        "headline": "酒田市一般職の職員の給与に関する条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 27,
+        "title": "酒田市体育施設設置管理条例の一部改正について",
+        "headline": "酒田市体育施設設置管理条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 28,
+        "title": "酒田市空家等の適正管理に関する条例の制定について",
+        "headline": "酒田市空家等の適正管理に関する条例の制定",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 29,
+        "title": "酒田市空地の適正管理に関する条例の制定について",
+        "headline": "酒田市空地の適正管理に関する条例の制定",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=3",
+            "label": "議案概要（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 30,
+        "title": "酒田市印鑑条例及び酒田市手数料条例の一部改正について",
+        "headline": "酒田市印鑑条例及び酒田市手数料条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 31,
+        "title": "酒田市保育所設置条例の一部改正について",
+        "headline": "酒田市保育所設置条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 32,
+        "title": "酒田市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+        "headline": "酒田市特定乳児等通園支援事業の運営に関する基準を定める条例の制定",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 33,
+        "title": "酒田市介護保険条例の一部改正について",
+        "headline": "酒田市介護保険条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 34,
+        "title": "酒田市国民健康保険税条例の一部改正について",
+        "headline": "酒田市国民健康保険税条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 35,
+        "title": "酒田市立酒田看護専門学校授業料等に関する条例の一部改正について",
+        "headline": "酒田市立酒田看護専門学校授業料等に関する条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 36,
+        "title": "酒田市温泉・宿泊施設設置管理条例の一部改正について",
+        "headline": "酒田市温泉・宿泊施設設置管理条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 37,
+        "title": "酒田市悠々の杜温泉施設設置管理条例の一部改正について",
+        "headline": "酒田市悠々の杜温泉施設設置管理条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 38,
+        "title": "酒田市農業者健康管理センター設置管理条例の廃止について",
+        "headline": "酒田市農業者健康管理センター設置管理条例の廃止",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=4",
+            "label": "議案概要（PDF・4ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 39,
+        "title": "酒田市下水道事業の設置等に関する条例の一部改正について",
+        "headline": "酒田市下水道事業の設置等に関する条例の一部改正",
+        "category": "条例",
+        "summary": "",
+        "result": "3月12日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 40,
+        "title": "令和7年度酒田市一般会計補正予算(第13号)",
+        "headline": "令和7年度酒田市一般会計補正予算（第13号）",
+        "category": "予算",
+        "summary": "",
+        "result": "3月17日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=2",
+            "label": "議決結果（PDF・2ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260317tsuika.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "諮",
+        "number": 1,
+        "title": "人権擁護委員の候補者の推薦について",
+        "headline": "人権擁護委員の候補者の推薦",
+        "category": "諮問",
+        "summary": "",
+        "result": "3月12日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "諮",
+        "number": 2,
+        "title": "人権擁護委員の候補者の推薦について",
+        "headline": "人権擁護委員の候補者の推薦",
+        "category": "諮問",
+        "summary": "",
+        "result": "3月12日 同意",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260218gaiyou.pdf#page=5",
+            "label": "議案概要（PDF・5ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議会",
+        "number": 1,
+        "title": "酒田市議会政務活動費の交付に関する条例の一部改正について",
+        "headline": "酒田市議会政務活動費の交付に関する条例の一部改正",
+        "category": "議会提出議案",
+        "summary": "",
+        "result": "3月17日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議員派遣",
+        "number": 0,
+        "title": "議員派遣について",
+        "headline": "議員派遣",
+        "category": "議員派遣",
+        "summary": "",
+        "result": "3月17日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-03.pdf#page=3",
+            "label": "議決結果（PDF・3ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-02",
+    "label": "令和8年 第3回2月臨時議会",
+    "dates": "掲載件数 2件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "議",
+        "number": 3,
+        "title": "令和7年度酒田市一般会計補正予算(第11号)",
+        "headline": "令和7年度酒田市一般会計補正予算（第11号）",
+        "category": "予算",
+        "summary": "",
+        "result": "2月10日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-02.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260206gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 4,
+        "title": "請負契約の締結について((繰越明許費)令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事(その18))",
+        "headline": "請負契約の締結（（繰越明許費）令和7年度農地・農業用施設災害復旧事業農地等災害復旧工事（その18））",
+        "category": "契約",
+        "summary": "",
+        "result": "2月10日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-02.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260206gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-01",
+    "label": "令和8年 第2回1月臨時議会",
+    "dates": "掲載件数 2件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "報",
+        "number": 1,
+        "title": "専決事項の報告について(損害賠償の額の決定)",
+        "headline": "専決事項の報告（損害賠償の額の決定）",
+        "category": "報告",
+        "summary": "",
+        "result": "1月26日 報告",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/giketsukekka_R8.1.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260123gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      },
+      {
+        "kind": "議",
+        "number": 2,
+        "title": "令和7年度酒田市一般会計補正予算(第10号)",
+        "headline": "令和7年度酒田市一般会計補正予算（第10号）",
+        "category": "予算",
+        "summary": "",
+        "result": "1月26日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/giketsukekka_R8.1.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260123gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-1",
+    "label": "令和8年 第1回1月招集議会",
+    "dates": "掲載件数 1件",
+    "note": "",
+    "bills": [
+      {
+        "kind": "議",
+        "number": 1,
+        "title": "令和7年度酒田市一般会計補正予算(第9号)",
+        "headline": "令和7年度酒田市一般会計補正予算（第9号）",
+        "category": "予算",
+        "summary": "",
+        "result": "1月9日 可決",
+        "references": [
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.files/R08-01syousyu.pdf#page=1",
+            "label": "議決結果（PDF・1ページ）"
+          },
+          {
+            "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.files/20260105gaiyou.pdf#page=1",
+            "label": "議案概要（PDF・1ページ）"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・議案資料・議案概要",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022026gian.html"
+      },
+      {
+        "label": "議決結果一覧",
+        "url": "https://www.city.sakata.lg.jp/shisei/shigikai/gikaishikumi/giketsu-kekka.html"
+      }
+    ]
+  }
+]
